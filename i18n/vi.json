@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "Hãy thanh toán trong từng nhóm. Số tiền khác loại tiền tệ không bao giờ được cộng chung.",
 "You owe {name}": "Bạn nợ {name}",
 "{name} owes you": "{name} nợ bạn",
-"Your share: {change}": "Phần của bạn: {change}"
+"Your share: {change}": "Phần của bạn: {change}",
+"{who} joined as \"{name}\"": "{who} đã tham gia với tên \"{name}\"",
+"{n} people": "{n} người"
 }

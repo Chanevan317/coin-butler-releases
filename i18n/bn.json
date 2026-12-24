@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "প্রতিটি গ্রুপের ভেতরে হিসাব মেটান। ভিন্ন মুদ্রার পরিমাণ কখনো যোগ করা হয় না।",
 "You owe {name}": "আপনি {name}-এর কাছে ঋণী",
 "{name} owes you": "{name} আপনার কাছে ঋণী",
-"Your share: {change}": "আপনার ভাগ: {change}"
+"Your share: {change}": "আপনার ভাগ: {change}",
+"{who} joined as \"{name}\"": "{who} \"{name}\" হিসেবে যোগ দিয়েছেন",
+"{n} people": "{n} জন"
 }

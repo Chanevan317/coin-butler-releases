@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "각 그룹 안에서 정산하세요. 다른 통화의 금액은 절대 합산되지 않아요.",
 "You owe {name}": "{name} 님에게 빚짐",
 "{name} owes you": "{name} 님이 나에게 빚짐",
-"Your share: {change}": "내 몫: {change}"
+"Your share: {change}": "내 몫: {change}",
+"{who} joined as \"{name}\"": "{who} 님이 \"{name}\"(으)로 참여함",
+"{n} people": "{n}명"
 }

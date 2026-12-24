@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "ہر گروپ کے اندر حساب کریں۔ مختلف کرنسیوں کی رقمیں کبھی جمع نہیں کی جاتیں۔",
 "You owe {name}": "آپ پر {name} کا بقایا",
 "{name} owes you": "{name} پر آپ کا بقایا",
-"Your share: {change}": "آپ کا حصہ: {change}"
+"Your share: {change}": "آپ کا حصہ: {change}",
+"{who} joined as \"{name}\"": "{who} \"{name}\" کے طور پر شامل ہوئے",
+"{n} people": "{n} افراد"
 }

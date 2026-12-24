@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "Lipaneni ndani ya kila kikundi. Kiasi katika sarafu tofauti hakijumlishwi kamwe.",
 "You owe {name}": "Unadaiwa na {name}",
 "{name} owes you": "{name} anadaiwa nawe",
-"Your share: {change}": "Sehemu yako: {change}"
+"Your share: {change}": "Sehemu yako: {change}",
+"{who} joined as \"{name}\"": "{who} amejiunga kama \"{name}\"",
+"{n} people": "Watu {n}"
 }

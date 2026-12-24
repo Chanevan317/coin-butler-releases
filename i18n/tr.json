@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "Her grubun içinde ödeşin. Farklı para birimlerindeki tutarlar asla toplanmaz.",
 "You owe {name}": "{name} kişisine borçlusun",
 "{name} owes you": "{name} sana borçlu",
-"Your share: {change}": "Payın: {change}"
+"Your share: {change}": "Payın: {change}",
+"{who} joined as \"{name}\"": "{who}, \"{name}\" olarak katıldı",
+"{n} people": "{n} kişi"
 }

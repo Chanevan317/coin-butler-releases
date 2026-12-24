@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "Рассчитывайтесь внутри каждой группы. Суммы в разных валютах никогда не складываются.",
 "You owe {name}": "Вы должны {name}",
 "{name} owes you": "{name} должен вам",
-"Your share: {change}": "Ваша доля: {change}"
+"Your share: {change}": "Ваша доля: {change}",
+"{who} joined as \"{name}\"": "{who} присоединился(-ась) как «{name}»",
+"{n} people": "Участников: {n}"
 }

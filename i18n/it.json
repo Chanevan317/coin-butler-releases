@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "Salda i conti dentro ogni gruppo. Importi in valute diverse non vengono mai sommati.",
 "You owe {name}": "Devi a {name}",
 "{name} owes you": "{name} ti deve",
-"Your share: {change}": "La tua quota: {change}"
+"Your share: {change}": "La tua quota: {change}",
+"{who} joined as \"{name}\"": "{who} si è unito come \"{name}\"",
+"{n} people": "{n} persone"
 }

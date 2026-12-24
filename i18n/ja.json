@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "精算は各グループ内で行ってください。異なる通貨の金額が合算されることはありません。",
 "You owe {name}": "{name}さんに借りがあります",
 "{name} owes you": "{name}さんがあなたに借りがあります",
-"Your share: {change}": "あなたの負担分：{change}"
+"Your share: {change}": "あなたの負担分：{change}",
+"{who} joined as \"{name}\"": "{who}が「{name}」として参加",
+"{n} people": "{n} 人"
 }

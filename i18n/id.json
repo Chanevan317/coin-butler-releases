@@ -587,5 +587,7 @@
 "Settle up inside each group. Amounts in different currencies are never added together.": "Lunasi di dalam setiap grup. Jumlah dalam mata uang berbeda tidak pernah dijumlahkan.",
 "You owe {name}": "Anda berutang ke {name}",
 "{name} owes you": "{name} berutang ke Anda",
-"Your share: {change}": "Bagian Anda: {change}"
+"Your share: {change}": "Bagian Anda: {change}",
+"{who} joined as \"{name}\"": "{who} bergabung sebagai \"{name}\"",
+"{n} people": "{n} orang"
 }

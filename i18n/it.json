@@ -613,5 +613,10 @@
 "Interest": "Interessi",
 "Rent received": "Affitto ricevuto",
 "Sold items": "Oggetti venduti",
-"Allowance": "Paghetta"
+"Allowance": "Paghetta",
+"Discard changes?": "Annullare le modifiche?",
+"What you've entered here will be lost.": "Quello che hai inserito qui andrà perso.",
+"Discard": "Annulla modifiche",
+"Keep editing": "Continua a modificare",
+"More": "Altro"
 }

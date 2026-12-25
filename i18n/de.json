@@ -613,5 +613,10 @@
 "Interest": "Zinsen",
 "Rent received": "Mieteinnahmen",
 "Sold items": "Verkaufte Sachen",
-"Allowance": "Taschengeld"
+"Allowance": "Taschengeld",
+"Discard changes?": "Änderungen verwerfen?",
+"What you've entered here will be lost.": "Was du hier eingegeben hast, geht verloren.",
+"Discard": "Verwerfen",
+"Keep editing": "Weiter bearbeiten",
+"More": "Mehr"
 }

@@ -613,5 +613,10 @@
 "Interest": "Faiz",
 "Rent received": "Kira geliri",
 "Sold items": "Satılan eşyalar",
-"Allowance": "Harçlık"
+"Allowance": "Harçlık",
+"Discard changes?": "Değişiklikler silinsin mi?",
+"What you've entered here will be lost.": "Buraya girdikleriniz kaybolacak.",
+"Discard": "Sil",
+"Keep editing": "Düzenlemeye devam et",
+"More": "Diğer"
 }

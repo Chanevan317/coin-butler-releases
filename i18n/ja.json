@@ -613,5 +613,10 @@
 "Interest": "利息",
 "Rent received": "家賃収入",
 "Sold items": "売ったもの",
-"Allowance": "お小遣い"
+"Allowance": "お小遣い",
+"Discard changes?": "変更を破棄しますか？",
+"What you've entered here will be lost.": "ここで入力した内容は失われます。",
+"Discard": "破棄",
+"Keep editing": "編集を続ける",
+"More": "その他"
 }

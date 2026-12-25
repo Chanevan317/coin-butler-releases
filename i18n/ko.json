@@ -613,5 +613,10 @@
 "Interest": "이자",
 "Rent received": "임대 수입",
 "Sold items": "판매한 물건",
-"Allowance": "용돈"
+"Allowance": "용돈",
+"Discard changes?": "변경사항을 삭제할까요?",
+"What you've entered here will be lost.": "여기에 입력한 내용이 사라집니다.",
+"Discard": "삭제",
+"Keep editing": "계속 편집",
+"More": "더보기"
 }

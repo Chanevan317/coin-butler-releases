@@ -613,5 +613,10 @@
 "Interest": "Проценты",
 "Rent received": "Аренда (доход)",
 "Sold items": "Продажа вещей",
-"Allowance": "Карманные деньги"
+"Allowance": "Карманные деньги",
+"Discard changes?": "Отменить изменения?",
+"What you've entered here will be lost.": "Введённые здесь данные будут потеряны.",
+"Discard": "Отменить",
+"Keep editing": "Продолжить",
+"More": "Ещё"
 }

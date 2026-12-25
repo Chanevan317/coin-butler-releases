@@ -618,5 +618,7 @@
 "What you've entered here will be lost.": "여기에 입력한 내용이 사라집니다.",
 "Discard": "삭제",
 "Keep editing": "계속 편집",
-"More": "더보기"
+"More": "더보기",
+"System": "시스템",
+"Turn it off if scrolling stutters": "스크롤이 끊기면 꺼 주세요"
 }

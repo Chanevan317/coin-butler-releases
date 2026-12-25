@@ -618,5 +618,7 @@
 "What you've entered here will be lost.": "আপনি এখানে যা লিখেছেন তা হারিয়ে যাবে।",
 "Discard": "বাতিল করুন",
 "Keep editing": "সম্পাদনা চালিয়ে যান",
-"More": "আরও"
+"More": "আরও",
+"System": "সিস্টেম",
+"Turn it off if scrolling stutters": "স্ক্রল আটকে গেলে এটি বন্ধ করুন"
 }

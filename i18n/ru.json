@@ -618,5 +618,7 @@
 "What you've entered here will be lost.": "Введённые здесь данные будут потеряны.",
 "Discard": "Отменить",
 "Keep editing": "Продолжить",
-"More": "Ещё"
+"More": "Ещё",
+"System": "Системная",
+"Turn it off if scrolling stutters": "Выключите, если прокрутка подтормаживает"
 }

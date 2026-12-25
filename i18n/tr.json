@@ -618,5 +618,7 @@
 "What you've entered here will be lost.": "Buraya girdikleriniz kaybolacak.",
 "Discard": "Sil",
 "Keep editing": "Düzenlemeye devam et",
-"More": "Diğer"
+"More": "Diğer",
+"System": "Sistem",
+"Turn it off if scrolling stutters": "Kaydırma takılırsa kapatın"
 }

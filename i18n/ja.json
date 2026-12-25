@@ -618,5 +618,7 @@
 "What you've entered here will be lost.": "ここで入力した内容は失われます。",
 "Discard": "破棄",
 "Keep editing": "編集を続ける",
-"More": "その他"
+"More": "その他",
+"System": "システム",
+"Turn it off if scrolling stutters": "スクロールがカクつく場合はオフにしてください"
 }
